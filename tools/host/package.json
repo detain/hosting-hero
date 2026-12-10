@@ -19,7 +19,7 @@
     "@hh/sim-core": "workspace:*",
     "relay-tools": "workspace:*",
     "transport-tools": "workspace:*",
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
